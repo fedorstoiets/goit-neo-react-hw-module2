@@ -1,0 +1,19 @@
+.description {
+  margin-bottom: 24px;
+}
+
+.title {
+  margin: 0 0 12px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(30px, 7vw, 40px);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  color: #513625;
+}
+
+.text {
+  margin: 0;
+  color: #6c5b50;
+  font-size: 16px;
+  line-height: 1.6;
+}

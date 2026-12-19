@@ -1,0 +1,64 @@
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.options button {
+  flex: 1 1 86px;
+  min-height: 44px;
+  padding: 10px 14px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.options button:focus-visible {
+  outline: 3px solid #78533c;
+  outline-offset: 3px;
+}
+
+.good {
+  background: #e0efdf;
+  color: #245b38;
+}
+
+.good:hover {
+  background: #cce5cb;
+}
+
+.neutral {
+  background: #f0e6d4;
+  color: #725221;
+}
+
+.neutral:hover {
+  background: #e7d7ba;
+}
+
+.bad {
+  background: #f7e1dc;
+  color: #8a3c30;
+}
+
+.bad:hover {
+  background: #efcdc4;
+}
+
+.options .reset {
+  background: #fffdf9;
+  color: #6c5b50;
+  border-color: #c9b9a7;
+}
+
+.reset:hover {
+  background: #f0e9df;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .options button {
+    transition: none;
+  }
+}

@@ -1,0 +1,54 @@
+.feedback {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  font-size: 16px;
+}
+
+.row,
+.total,
+.positive {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.feedback dt {
+  color: #6c5b50;
+}
+
+.feedback dd {
+  margin: 0;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.good {
+  color: #245b38;
+}
+
+.bad {
+  color: #8a3c30;
+}
+
+.total {
+  padding-top: 12px;
+  border-top: 1px solid #e8dfd2;
+}
+
+.positive {
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: #eaf2e8;
+  color: #245b38;
+}
+
+.positive dt {
+  color: #245b38;
+  font-weight: 650;
+}
+
+.positive dd {
+  font-size: 24px;
+}
