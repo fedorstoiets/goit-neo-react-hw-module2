@@ -1,6 +1,4 @@
-# React Homework — Module 2: State and Forms
-
-GoIT Neoversity • Topic 4: State and Forms
+# Тема 4. Стан і форми. Домашня робота
 
 **Sip Happens Café** is a single-page feedback widget for collecting customer
 ratings of café service. The application demonstrates React state, event
@@ -11,7 +9,6 @@ persistence.
 
 - [GitHub repository](https://github.com/fedorstoiets/goit-neo-react-hw-module2)
 - [Live application on Vercel](https://goit-neo-react-hw-module2-lime.vercel.app/)
-- [Download the latest repository ZIP](https://github.com/fedorstoiets/goit-neo-react-hw-module2/archive/refs/heads/main.zip)
 
 ## Implemented functionality
 
